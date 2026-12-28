@@ -62,9 +62,9 @@ The maximum Sharpe portfolio achieved an in-sample Sharpe ratio of 1.347, compar
 
 ### [UK Macroeconomic Analysis](https://github.com/Saharaxi/uk-economic-analysis)
 
-Empirical analysis of relationships between UK inflation, interest rates, unemployment and economic growth using historical macroeconomic data from the Bank of England and Office for National Statistics.
+Empirical investigation of UK inflation, monetary policy, unemployment and real GDP growth using 96 quarterly observations spanning 2000–2024. The project integrates official Office for National Statistics and Bank of England datasets, applying statistical analysis and econometric modelling to investigate macroeconomic relationships across changing economic conditions.
 
-**Tools and methods:** Python, Pandas, Statsmodels, multiple regression, macroeconomic analysis and data visualisation.
+**Tools and methods:** Python, Pandas, Statsmodels, OLS regression, correlation analysis, time-series data preparation and economic visualisation.
 
 ---
 
