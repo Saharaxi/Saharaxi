@@ -20,7 +20,7 @@ My professional experience in motor insurance claims management and accountancy 
 
 ## Featured Research
 
-### UK Motor Insurance Market Review 2022–2025
+### [UK Motor Insurance Market Review 2022–2025](https://github.com/Saharaxi/uk-motor-insurance-review)
 
 A simulated regulatory research engagement examining claims performance, consumer outcomes and the effectiveness of existing reporting measures using publicly available Financial Conduct Authority (FCA) data.
 
