@@ -1,99 +1,113 @@
-# Hi, I'm Sahara 👋
+# Sahara Ali
 
-I'm an Economics with Econometrics student at City, University of London with a strong interest in finance, investment management and data analytics.
+### Economics with Econometrics | Financial Research & Data Analytics
 
-I'm currently building practical projects in Python, SQL and Power BI to develop the analytical skills used in finance, asset management and business intelligence.
+City, University of London · London, United Kingdom
 
----
-
-## Technical Skills
-
-**Programming**
-- Python
-- SQL
-
-**Data Analysis**
-- Pandas
-- NumPy
-- SciPy
-- Matplotlib
-
-**Business Intelligence**
-- Power BI
-- PostgreSQL
-
-**Finance**
-- Portfolio Optimisation
-- Monte Carlo Simulation
-- Econometrics
-- Regression Analysis
-- Risk Analysis
+[LinkedIn](https://www.linkedin.com/in/sahara-a-634105291/) · [Research Dashboard](https://saharaxi.github.io/uk-motor-insurance-review/)
 
 ---
 
-## Featured Projects
+## About
 
-### 📈 Portfolio Optimisation & Risk Analysis
-Applied Modern Portfolio Theory to optimise an investment portfolio using historical market data, Monte Carlo simulation and constrained optimisation.
+I am a final-year Economics with Econometrics student at City, University of London, with interests in financial markets, investment management, regulatory economics and quantitative research.
 
-**Skills:** Python, NumPy, SciPy, Finance
+My work combines economic theory, statistical modelling and data engineering to investigate financial and economic questions. I use Python, SQL and Stata to conduct empirical research, construct analytical datasets and communicate findings through interactive dashboards and research publications.
 
----
-
-### 🛒 E-commerce Sales Dashboard
-Built an interactive Power BI dashboard analysing customer behaviour, revenue trends and product performance.
-
-**Skills:** Power BI, SQL, Python
+My professional experience in motor insurance claims management and accountancy complements my academic background in economics and econometrics.
 
 ---
 
-### 📊 UK Economic Analysis
-Analysed UK macroeconomic indicators using regression analysis and statistical modelling.
+## Featured Research
 
-**Skills:** Python, Econometrics, Statistics
+### UK Motor Insurance Market Review 2022–2025
 
----
+A simulated regulatory research engagement examining claims performance, consumer outcomes and the effectiveness of existing reporting measures using publicly available Financial Conduct Authority (FCA) data.
 
-### 🚗 Insurance Claims Analysis
-Analysed insurance claims data using Python, SQL and PostgreSQL to identify trends and investigate fraud indicators.
+The project investigates whether changes in motor insurance premiums are supported by developments in claims expenditure, alongside differences in consumer outcomes across reporting firms.
 
-**Skills:** Python, SQL, PostgreSQL
+**Research coverage**
 
----
+| Indicator | Coverage |
+|---|---:|
+| Reporting period | 2022–2025 |
+| Insurance firms | 70 |
+| Firm-year observations | 204 |
+| Balanced panel | 34 firms |
+| Principal econometric sample | 187 observations |
+| Research visualisations | 13 |
 
-## Currently Learning
+**Selected findings**
 
-- Advanced Python
-- Financial Modelling
-- Machine Learning
-- Portfolio Management
+- Written premiums per policy increased by 31.4%, compared with a 21.6% increase in estimated claims expenditure per policy.
+- Three firms recorded complaints bands entirely above the annual market benchmark in multiple reporting years.
+- Published claims indicators explained 1.93% of remaining complaints variation after controlling for firm and year effects.
+- Simulation analysis examined how the precision of regulatory reporting bands affects market benchmarking and econometric estimation.
 
----
+**Methods:** Panel econometrics, two-way fixed effects, Monte Carlo simulation, sensitivity analysis, PostgreSQL and interactive data visualisation.
 
-## Career Interests
-
-- Asset Management
-- Investment Banking
-- Equity Research
-- Investment Analysis
-- Data Analytics
-- Quantitative Finance
+[Research Repository](https://github.com/Saharaxi/uk-motor-insurance-review) · [Live Dashboard](https://saharaxi.github.io/uk-motor-insurance-review/) · [Full Report](https://github.com/Saharaxi/uk-motor-insurance-review/blob/main/reports/pdf/UK_Motor_Insurance_Market_Review_2022-2025.pdf) · [Executive Briefing](https://github.com/Saharaxi/uk-motor-insurance-review/blob/main/reports/pdf/UK_Motor_Insurance_Market_Review_2022-2025_Executive_Briefing.pdf) · [Technical Appendix](https://github.com/Saharaxi/uk-motor-insurance-review/blob/main/reports/pdf/UK_Motor_Insurance_Market_Review_2022-2025_Technical_Appendix.pdf)
 
 ---
 
+## Quantitative Finance & Economic Research
 
+### [Portfolio Optimisation & Risk Analysis](https://github.com/Saharaxi/portfolio-optimization-risk-analysis)
 
-<!--
-**Saharaxi/Saharaxi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Application of Modern Portfolio Theory to historical financial market data, examining asset allocation, portfolio diversification and risk-adjusted performance through Monte Carlo simulation and constrained optimisation.
 
-Here are some ideas to get you started:
+**Tools and methods:** Python, NumPy, SciPy, portfolio optimisation, financial modelling and risk analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [UK Macroeconomic Analysis](https://github.com/Saharaxi/uk-economic-analysis)
+
+Empirical analysis of relationships between UK inflation, interest rates, unemployment and economic growth using historical macroeconomic data from the Bank of England and Office for National Statistics.
+
+**Tools and methods:** Python, Pandas, Statsmodels, multiple regression, macroeconomic analysis and data visualisation.
+
+---
+
+## Applied Data Analytics
+
+### [Motor Insurance Claims & Fraud Analysis](https://github.com/Saharaxi/insurance-claims-analysis)
+
+Analysis of over 15,000 motor insurance claims to investigate claims patterns, fraud indicators and potential risk factors using Python and a relational PostgreSQL database.
+
+**Tools:** Python, PostgreSQL, SQL and Pandas.
+
+### [E-commerce Sales Analysis](https://github.com/Saharaxi/ecommerce-sales-analysis)
+
+Analysis of over 500,000 retail transaction records, examining revenue trends, customer behaviour, product performance and geographical sales distribution through an interactive Excel dashboard.
+
+**Tools:** Python, Pandas, Excel, PivotTables and interactive dashboards.
+
+---
+
+## Technical Expertise
+
+| Area | Skills |
+|---|---|
+| Programming | Python, SQL, Stata |
+| Econometrics | OLS, multiple regression, panel data, fixed effects, time series analysis |
+| Statistical Analysis | Hypothesis testing, Monte Carlo simulation, sensitivity analysis, model diagnostics |
+| Quantitative Finance | Portfolio optimisation, risk-adjusted performance, diversification, Modern Portfolio Theory |
+| Data Engineering | PostgreSQL, relational databases, data cleaning, validation and automated pipelines |
+| Python Libraries | Pandas, NumPy, SciPy, Statsmodels, Linearmodels, Matplotlib, Seaborn |
+| Business Intelligence | Power BI, Excel, interactive dashboards |
+| Development | Git, GitHub, VS Code, Jupyter Notebook |
+
+---
+
+## Research Interests
+
+- Financial markets and investment management
+- Asset allocation and portfolio risk
+- Applied econometrics and quantitative research
+- Macroeconomics and monetary policy
+- Financial regulation and consumer protection
+- Insurance economics
+
+---
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sahara-a-634105291/) · [GitHub](https://github.com/Saharaxi)
