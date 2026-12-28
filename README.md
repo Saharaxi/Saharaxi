@@ -4,7 +4,7 @@
 
 City, University of London · London, United Kingdom
 
-[LinkedIn](https://www.linkedin.com/in/sahara-a-634105291/) · [Research Dashboard](https://saharaxi.github.io/uk-motor-insurance-review/)
+[LinkedIn](https://www.linkedin.com/in/sahara-j-ali/) · [Research Dashboard](https://saharaxi.github.io/uk-motor-insurance-review/)
 
 ---
 
