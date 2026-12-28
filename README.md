@@ -70,11 +70,13 @@ Empirical investigation of UK inflation, monetary policy, unemployment and real 
 
 ## Applied Data Analytics
 
-### [Motor Insurance Claims & Fraud Analysis](https://github.com/Saharaxi/insurance-claims-analysis)
+### [Motor Insurance Claims & Fraud Analysis](https://github.com/Saharaxi/motor-insurance-fraud-analysis)
 
-Analysis of over 15,000 motor insurance claims to investigate claims patterns, fraud indicators and potential risk factors using Python and a relational PostgreSQL database.
+Exploratory analysis of 15,420 historical motor insurance claims using Python and PostgreSQL. The project applies 30 SQL queries and statistical visualisations to investigate fraud prevalence, policy characteristics, accident circumstances and data quality.
 
-**Tools:** Python, PostgreSQL, SQL and Pandas.
+The analysis identified an overall recorded fraud rate of 5.99%, examined differences across claims categories and highlighted classification inconsistencies affecting 4,987 observations.
+
+**Tools and methods:** Python, PostgreSQL, SQL, Pandas, Matplotlib, exploratory data analysis and claims risk assessment.
 
 ### [E-commerce Sales Analysis](https://github.com/Saharaxi/ecommerce-sales-analysis)
 
