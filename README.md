@@ -54,9 +54,11 @@ The project investigates whether changes in motor insurance premiums are support
 
 ### [Portfolio Optimisation & Risk Analysis](https://github.com/Saharaxi/portfolio-optimization-risk-analysis)
 
-Application of Modern Portfolio Theory to historical financial market data, examining asset allocation, portfolio diversification and risk-adjusted performance through Monte Carlo simulation and constrained optimisation.
+Quantitative investment research applying Modern Portfolio Theory to ten years of historical market data across eight US equities. The project combines 10,000 Monte Carlo portfolio simulations with constrained numerical optimisation to investigate asset allocation, diversification and risk-adjusted performance.
 
-**Tools and methods:** Python, NumPy, SciPy, portfolio optimisation, financial modelling and risk analysis.
+The maximum Sharpe portfolio achieved an in-sample Sharpe ratio of 1.347, compared with 1.145 for an equally weighted benchmark. Minimum volatility optimisation reduced estimated annualised volatility by 24.3%.
+
+**Tools and methods:** Python, NumPy, Pandas, SciPy, Modern Portfolio Theory, Monte Carlo simulation and constrained optimisation.
 
 ### [UK Macroeconomic Analysis](https://github.com/Saharaxi/uk-economic-analysis)
 
