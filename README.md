@@ -76,9 +76,9 @@ Analysis of over 15,000 motor insurance claims to investigate claims patterns, f
 
 ### [E-commerce Sales Analysis](https://github.com/Saharaxi/ecommerce-sales-analysis)
 
-Analysis of over 500,000 retail transaction records, examining revenue trends, customer behaviour, product performance and geographical sales distribution through an interactive Excel dashboard.
+Commercial analysis of over 540,000 retail transaction records, examining £8.89 million in gross sales, customer spending concentration, purchasing behaviour and geographical performance through Python, PostgreSQL and an interactive Power BI dashboard.
 
-**Tools:** Python, Pandas, Excel, PivotTables and interactive dashboards.
+**Tools:** Python, Pandas, PostgreSQL, SQL and Power BI.
 
 ---
 
